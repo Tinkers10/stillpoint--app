@@ -3,34 +3,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Privacy Policy for Stillpoint: 3am Reality Check. All data stays on your device — no accounts, no analytics, no tracking.">
+    <meta name="theme-color" content="#0b0c14">
+    <meta property="og:title" content="Stillpoint — Privacy Policy">
+    <meta property="og:description" content="All data stays on your device — no accounts, no analytics, no tracking.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0c14'/%3E%3Ccircle cx='32' cy='34' r='17' fill='%23a3b0ff'/%3E%3Ccircle cx='39' cy='28' r='15' fill='%230b0c14'/%3E%3C/svg%3E">
     <title>Privacy Policy — Stillpoint: 3am Reality Check</title>
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif; background: #0a0a0f; color: #e0e0e8; line-height: 1.7; padding: 40px 20px; }
-        .container { max-width: 640px; margin: 0 auto; }
-        .logo { font-size: 22px; font-weight: 300; color: #fff; letter-spacing: 0.5px; margin-bottom: 4px; }
-        .tagline { font-size: 14px; color: #8888aa; margin-bottom: 48px; }
-        nav { display: flex; gap: 24px; margin-bottom: 48px; border-bottom: 1px solid #1a1a2e; padding-bottom: 16px; }
-        nav a { font-size: 14px; color: #8888aa; text-decoration: none; }
-        nav a:hover, nav a.active { color: #a0a0d0; }
-        h1 { font-size: 26px; font-weight: 300; color: #fff; margin-bottom: 8px; }
-        .updated { font-size: 13px; color: #8888aa; margin-bottom: 36px; }
-        h2 { font-size: 17px; font-weight: 600; color: #c8c8e0; margin-top: 36px; margin-bottom: 10px; }
-        p, li { font-size: 15px; color: #b0b0c8; margin-bottom: 12px; }
-        ul { padding-left: 22px; margin-bottom: 14px; }
-        a { color: #8899dd; text-decoration: none; }
-        a:hover { text-decoration: underline; }
-        .footer { margin-top: 60px; padding-top: 20px; border-top: 1px solid #1a1a2e; font-size: 13px; color: #555577; display: flex; gap: 20px; }
-    </style>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <div class="container">
-        <div class="logo">Stillpoint</div>
-        <div class="tagline">3am Reality Check</div>
+        <header class="site-header">
+            <div class="moon-mark" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="32" cy="34" r="17" fill="#a3b0ff"/>
+                    <circle cx="39" cy="28" r="15" fill="#161928"/>
+                </svg>
+            </div>
+            <div>
+                <div class="logo">Stillpoint</div>
+                <div class="tagline">3am Reality Check</div>
+            </div>
+        </header>
 
-        <nav>
+        <nav aria-label="Site">
             <a href="index.html">Support</a>
-            <a href="privacy.html" class="active">Privacy Policy</a>
+            <a href="privacy.html" class="active" aria-current="page">Privacy Policy</a>
             <a href="terms.html">Terms of Use</a>
         </nav>
 
@@ -47,7 +46,7 @@
         <p>The app offers optional voice input using Apple's on-device Speech Recognition framework. Audio is processed locally by iOS and is not recorded, stored, or transmitted by the app.</p>
 
         <h2>Subscriptions</h2>
-        <p>Premium subscriptions are managed entirely through Apple's App Store and RevenueCat. We receive anonymized purchase status only (whether you have an active subscription) — never your name, email, or payment details. See <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a> and <a href="https://www.revenuecat.com/privacy/">RevenueCat's Privacy Policy</a>.</p>
+        <p>Premium subscriptions are managed entirely through Apple's App Store and RevenueCat. We receive anonymized purchase status only (whether you have an active subscription) — never your name, email, or payment details. See <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple's Privacy Policy</a> and <a href="https://www.revenuecat.com/privacy/" rel="noopener">RevenueCat's Privacy Policy</a>.</p>
 
         <h2>Analytics and Tracking</h2>
         <p>The app does not include any analytics SDKs, tracking pixels, advertising identifiers, or third-party analytics. We do not track your usage behavior.</p>
@@ -58,14 +57,17 @@
         <h2>Children's Privacy</h2>
         <p>The app is not directed at children under 13. We do not knowingly collect information from children.</p>
 
-        <h2>Contact</h2>
-        <p>Questions about this policy? Email us at <a href="mailto:info@el-two.com">info@el-two.com</a>.</p>
+        <h2>Changes to This Policy</h2>
+        <p>If we make material changes to this policy, we will update this page and revise the "Last updated" date above.</p>
 
-        <div class="footer">
+        <h2>Contact</h2>
+        <p>Questions about this policy? Email us at <a href="mailto:info@el-two.com?subject=Stillpoint%20Privacy">info@el-two.com</a>.</p>
+
+        <footer class="footer">
             <span>&copy; 2026 Stillpoint</span>
             <a href="index.html">Support</a>
             <a href="terms.html">Terms of Use</a>
-        </div>
+        </footer>
     </div>
 </body>
 </html>

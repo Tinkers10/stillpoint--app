@@ -3,65 +3,108 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Support for Stillpoint: 3am Reality Check — help with subscriptions, restoring purchases, your data, and contacting us.">
+    <meta name="theme-color" content="#0b0c14">
+    <meta property="og:title" content="Stillpoint — Support">
+    <meta property="og:description" content="Help with subscriptions, restoring purchases, your data, and contacting the Stillpoint team.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0c14'/%3E%3Ccircle cx='32' cy='34' r='17' fill='%23a3b0ff'/%3E%3Ccircle cx='39' cy='28' r='15' fill='%230b0c14'/%3E%3C/svg%3E">
     <title>Support — Stillpoint: 3am Reality Check</title>
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif; background: #0a0a0f; color: #e0e0e8; line-height: 1.7; padding: 40px 20px; }
-        .container { max-width: 640px; margin: 0 auto; }
-        .logo { font-size: 22px; font-weight: 300; color: #fff; letter-spacing: 0.5px; margin-bottom: 4px; }
-        .tagline { font-size: 14px; color: #8888aa; margin-bottom: 48px; }
-        nav { display: flex; gap: 24px; margin-bottom: 48px; border-bottom: 1px solid #1a1a2e; padding-bottom: 16px; }
-        nav a { font-size: 14px; color: #8888aa; text-decoration: none; }
-        nav a:hover, nav a.active { color: #a0a0d0; }
-        h1 { font-size: 26px; font-weight: 300; color: #fff; margin-bottom: 8px; }
-        h2 { font-size: 17px; font-weight: 600; color: #c8c8e0; margin-top: 36px; margin-bottom: 10px; }
-        p { font-size: 15px; color: #b0b0c8; margin-bottom: 14px; }
-        .contact-card { background: #12121f; border: 1px solid #1e1e36; border-radius: 12px; padding: 24px; margin: 24px 0; }
-        .contact-card p { margin-bottom: 6px; }
-        a { color: #8899dd; text-decoration: none; }
-        a:hover { text-decoration: underline; }
-        .footer { margin-top: 60px; padding-top: 20px; border-top: 1px solid #1a1a2e; font-size: 13px; color: #555577; display: flex; gap: 20px; }
-    </style>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <div class="container">
-        <div class="logo">Stillpoint</div>
-        <div class="tagline">3am Reality Check</div>
+        <header class="site-header">
+            <div class="moon-mark" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="32" cy="34" r="17" fill="#a3b0ff"/>
+                    <circle cx="39" cy="28" r="15" fill="#161928"/>
+                </svg>
+            </div>
+            <div>
+                <div class="logo">Stillpoint</div>
+                <div class="tagline">3am Reality Check</div>
+            </div>
+        </header>
 
-        <nav>
-            <a href="index.html" class="active">Support</a>
+        <nav aria-label="Site">
+            <a href="index.html" class="active" aria-current="page">Support</a>
             <a href="privacy.html">Privacy Policy</a>
             <a href="terms.html">Terms of Use</a>
         </nav>
 
         <h1>Support</h1>
-        <p>We're here to help. If you're having trouble with the app, have questions about your subscription, or want to share feedback, reach out below.</p>
+        <p class="lede">We're here to help — with the app, your subscription, or anything else. Most questions are answered below; for everything else, email us and a real person will reply.</p>
 
-        <h2>Contact Us</h2>
-        <div class="contact-card">
-            <p><strong>Email:</strong> <a href="mailto:info@el-two.com">info@el-two.com</a></p>
-            <p style="color:#8888aa; font-size:14px;">We typically respond within 24 hours.</p>
+        <div class="card">
+            <p><strong>Contact us</strong></p>
+            <a class="btn" href="mailto:info@el-two.com?subject=Stillpoint%20Support">Email info@el-two.com</a>
+            <p class="note">We typically respond within 24 hours.</p>
         </div>
 
-        <h2>Frequently Asked Questions</h2>
+        <div class="crisis">
+            <h2>If you're in crisis right now</h2>
+            <p>Stillpoint is a wellness tool, not a substitute for professional care. If you're in distress or thinking about harming yourself, please reach out now:</p>
+            <p><strong>988 Suicide &amp; Crisis Lifeline</strong> — call or text <strong>988</strong> (US), or chat at <a href="https://988lifeline.org" rel="noopener">988lifeline.org</a>.<br>
+            Outside the US, find a helpline at <a href="https://findahelpline.com" rel="noopener">findahelpline.com</a> or contact local emergency services.</p>
+        </div>
 
-        <p><strong>How do I cancel my subscription?</strong><br>
-        Go to Settings &rarr; Apple ID &rarr; Subscriptions on your iPhone. Find Stillpoint and tap Cancel Subscription.</p>
+        <h2>Frequently asked questions</h2>
 
-        <p><strong>Is my data stored in the cloud?</strong><br>
-        No. All your data — journal entries, worry shelf items, session history — is stored locally on your device only. It never leaves your device.</p>
+        <details>
+            <summary>How do I cancel my subscription?</summary>
+            <div class="answer">
+                <p>Subscriptions are managed by Apple, not by us. On your iPhone, go to <strong>Settings &rarr; your name &rarr; Subscriptions</strong>, find Stillpoint, and tap <strong>Cancel Subscription</strong>. You'll keep Pro access until the end of the current billing period.</p>
+            </div>
+        </details>
 
-        <p><strong>I'm not seeing Pro features after subscribing.</strong><br>
-        Open the app, go to Settings, and tap Restore Purchases. If the issue persists, email us at <a href="mailto:info@el-two.com">info@el-two.com</a>.</p>
+        <details>
+            <summary>I subscribed but I'm not seeing Pro features.</summary>
+            <div class="answer">
+                <p>Open the app, go to <strong>Settings</strong>, and tap <strong>Restore Purchases</strong>. Make sure you're signed in with the same Apple ID you used to subscribe. If that doesn't fix it, email <a href="mailto:info@el-two.com?subject=Stillpoint%20Pro%20not%20unlocking">info@el-two.com</a> and we'll sort it out.</p>
+            </div>
+        </details>
 
-        <p><strong>Is this app a replacement for therapy?</strong><br>
-        No. Stillpoint is a personal wellness tool, not a medical device or therapy substitute. If you're in crisis, contact the <strong>988 Suicide and Crisis Lifeline</strong> (call or text 988 in the US) or your local emergency services.</p>
+        <details>
+            <summary>How do I get a refund?</summary>
+            <div class="answer">
+                <p>Apple handles all billing and refunds for App Store purchases. Visit <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>, sign in with your Apple ID, and request a refund for your Stillpoint purchase.</p>
+            </div>
+        </details>
 
-        <div class="footer">
+        <details>
+            <summary>Is my data stored in the cloud?</summary>
+            <div class="answer">
+                <p>No. All your data — journal entries, worry shelf items, session history — is stored locally on your device only. We have no servers holding your data, no accounts, and no way to read what you write. See our <a href="privacy.html">Privacy Policy</a>.</p>
+            </div>
+        </details>
+
+        <details>
+            <summary>What happens to my data if I get a new phone?</summary>
+            <div class="answer">
+                <p>Because your data lives only on your device, it doesn't sync between phones. If you set up a new iPhone by restoring from a backup of your old one, your entries may carry over with the rest of your app data — but we can't recover them for you, so don't delete the app or your old device's backup until you've confirmed everything is in place.</p>
+            </div>
+        </details>
+
+        <details>
+            <summary>Does voice input record or upload my audio?</summary>
+            <div class="answer">
+                <p>No. Voice input uses Apple's on-device speech recognition. Audio is processed locally by iOS and is never recorded, stored, or transmitted by the app.</p>
+            </div>
+        </details>
+
+        <details>
+            <summary>Is this app a replacement for therapy?</summary>
+            <div class="answer">
+                <p>No. Stillpoint is a personal wellness tool, not a medical device or a substitute for therapy or professional mental health care. If you're struggling, please talk to a qualified professional — and if you're in crisis, use the resources at the top of this page.</p>
+            </div>
+        </details>
+
+        <footer class="footer">
             <span>&copy; 2026 Stillpoint</span>
             <a href="privacy.html">Privacy Policy</a>
             <a href="terms.html">Terms of Use</a>
-        </div>
+        </footer>
     </div>
 </body>
 </html>
